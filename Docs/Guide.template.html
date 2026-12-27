@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ctrans 使用与验收指南</title>
+<style>
+:root{--bg:#f5f5f7;--ink:#1d1d1f;--muted:#5b5c61;--line:#d6d6db;--sheet:#fff;--key:#f2f2f5;--ink2:#363638}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased}
+main{width:min(770px,100%);margin:0 auto;padding:48px 32px 64px}header{display:flex;align-items:center;gap:13px;margin-bottom:23px}header img{width:74px;height:74px;margin-left:-7px}h1,h2,h3,p{margin:0}h1{font-size:35px;line-height:1.1;letter-spacing:-1px}h2{font-size:23px;font-weight:650;letter-spacing:-.5px;line-height:1.4;margin:0 0 10px}h3{font-size:16px;font-weight:600}header span,small,footer,.sub{color:var(--muted);font-size:13px}header span{display:block;margin-top:3px}p{margin-bottom:10px}p:last-child{margin-bottom:0}section{padding:25px 0;border-top:1px solid var(--line)}b,strong{font-weight:600}a{color:inherit;text-underline-offset:3px}kbd{display:inline-block;text-align:center;line-height:1.35;white-space:nowrap;font-family:inherit;font-size:.89em;letter-spacing:.03em;padding:3px 7px;border-radius:6px;background:var(--sheet);box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line);margin:0 2px}figure{margin:16px 0 4px}figure img{display:block;border-radius:12px;width:100%;border:1px solid var(--line)}figcaption{margin-top:7px;color:var(--muted);font-size:13px}.sample{background:var(--sheet);padding:18px 25px;border-radius:14px;font:24px/1.5 Georgia,serif;user-select:text;margin:15px 0 9px;box-shadow:inset 0 0 0 1px #8882}.sample::selection{color:#fff;background:#45454b}.columns{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}.step{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;gap:10px}.step h2{margin:0}
+ul{margin:8px 0;padding-left:1.3em}li{margin:3px 0}table{border-collapse:collapse;width:100%;margin:9px 0 4px}th,td{text-align:left;padding:8px 3px;border-bottom:1px solid var(--line);font-weight:400}th{color:var(--muted);font-size:13px}tr:last-child td{border-bottom:none}td:first-child{width:34%}footer{padding-top:17px;border-top:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root{--bg:#222225;--ink:#f5f5f7;--muted:#b6b6bd;--line:#44444a;--sheet:#303034;--key:#3d3d41;--ink2:#e7e7e9}}
+@media(max-width:540px){main{padding:25px 20px 48px}.columns{grid-template-columns:1fr;gap:12px}h2{font-size:21px}.sample{font-size:20px;padding:15px}td:first-child{width:45%}}
+@media print{body{background:#fff;font-size:12px;color:#222}main{padding:0}section{padding:13px 0;break-inside:avoid}header{margin-bottom:12px}h1{font-size:27px}h2{font-size:17px}figure img{width:80%}footer{color:#555}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="data:image/png;base64,ICON_DATA" alt="Ctrans 银灰玻璃图标"><div><h1>Ctrans</h1><span>使用与验收指南　·　1.0　·　macOS 15 或更高版本</span></div></header>
+<p>双击 <strong>Ctrans.app</strong>，打开翻译窗口。关闭窗口后，Ctrans 仍在菜单栏运行。单击菜单栏的对话气泡可重新打开，右键可选功能或退出。</p>
+<section>
+<h2>先试一次翻译</h2>
+<p>点输入框里的「试试查词」，查看 <strong>light</strong> 的系统词典释义。可用词典取决于这台 Mac 已启用的词库。再输入一句英文，按 <kbd>Return</kbd> 翻译，按 <kbd>⇧ Return</kbd> 换行。</p>
+<div class="columns">
+<div><h3>使用本机翻译</h3>默认用 Apple 翻译。首次使用新的语言组合，点「下载并翻译」，在系统窗口中确认。下载后可以离线翻译。</div>
+<div><h3>使用在线翻译</h3>点结果区的服务名称，选择 MyMemory 并确认。只发送待译文字，图片留在本机。重新启动后恢复 Apple 翻译。</div>
+</div>
+</section>
+<section>
+<div class="step"><h2>划词翻译</h2><kbd>⌃ ⌥ D</kbd></div>
+<p>在 Ctrans 右上角「设置」中给划词翻译开通「辅助功能」。回到浏览器，拖选下面这句英文，点击选区旁的「译」，或直接按 <strong>Control + Option + D</strong>。结果应在鼠标附近弹出。</p>
+<div class="sample" lang="en">A little practice goes a long way.</div>
+<p class="sub">参考意思是「练习一点点，也能有很大收获」。没有出现按钮时可试快捷键，或在选中文字的右键菜单中找「服务 → 使用 Ctrans 翻译」。</p>
+</section>
+<section>
+<div class="step"><h2>截图翻译</h2><kbd>⌃ ⌥ S</kbd></div>
+<p>首次使用需要允许「屏幕与系统音频录制」。按 <strong>Control + Option + S</strong>，拖动框选下面图片中的英文，松开鼠标。按 <kbd>Esc</kbd> 或点右键可取消。</p>
+<figure><img src="data:image/png;base64,SAMPLE_DATA" alt="英文验收图，图书馆九点开门"><figcaption>预期原文为 The library opens at nine.，译文意思是「图书馆九点开门」。也可以把图片拖到 Ctrans，或复制图片后按 ⇧⌘V，无需屏幕权限。</figcaption></figure>
+<p>只要图片里的文字时，按 <kbd>⌃ ⌥ C</kbd> 框选。识别结果会写入剪贴板，整个过程不调用在线翻译。</p>
+</section>
+<section><h2>常用快捷键</h2>
+<table><thead><tr><th>按键</th><th>操作</th></tr></thead><tbody>
+<tr><td>⌃ ⌥ A</td><td>调出输入窗口并选中原文</td></tr>
+<tr><td>⌃ ⌥ D ／ ⌃ ⌥ S</td><td>翻译选中文字 ／ 框选截图翻译</td></tr>
+<tr><td>⌃ ⌥ C</td><td>框选并复制识别文字</td></tr>
+<tr><td>⌘ O ／ ⇧ ⌘ V</td><td>打开图片 ／ 粘贴并翻译</td></tr>
+<tr><td>⇧ ⌘ C ／ ⌘ K</td><td>复制译文 ／ 清空输入</td></tr>
+<tr><td>⌘ T ／ ⌘ P</td><td>交换语言 ／ 置顶或取消置顶</td></tr>
+<tr><td>⌘ Y ／ ⌘ ,</td><td>历史与收藏 ／ 设置</td></tr>
+<tr><td>⌘ W ／ ⌘ Q</td><td>隐藏窗口 ／ 完全退出</td></tr>
+</tbody></table>
+<p class="sub">⌃ 是 Control，⌥ 是 Option，⇧ 是 Shift，⌘ 是 Command。前四组全局动作可以在 Ctrans 设置中改键或关闭。</p></section>
+<section><h2>权限、数据与常见问题</h2>
+<ul>
+<li>系统设置里的权限需要你本人确认。若已授权仍无效，按 ⌘Q 完全退出 Ctrans，再从相同位置启动。重新编译或更换位置后，系统可能要求重新授权。</li>
+<li>若快捷键显示「已被占用」，请换一组组合键。部分阅读器、受保护页面或密码框不提供选区，普通文档可改用截图翻译。</li>
+<li>智能互译会把中文译成英语，其他语言译成简体中文。短词、多语混排可能误判，可以手动指定语言。译文可朗读、复制或点星标收藏。</li>
+<li>截图不保存为文件。主动划词在无法直接取词时可能会模拟复制，随后尽量恢复原剪贴板。被动划词不模拟复制，可在设置中关闭。</li>
+<li>历史与收藏只存于本机。默认保留最近 100 条未收藏记录，可关闭记录并清空旧历史。清空时会保留收藏，需逐条删除收藏。</li>
+<li>MyMemory 提供<a href="https://mymemory.translated.net/doc/usagelimits.php">匿名免费额度</a>，每天约 5,000 字符。在线模式会发送翻译原文，包括从图片识别的文字。敏感信息请使用本机翻译。</li>
+</ul></section>
+<footer>Ctrans 1.0　·　原生 macOS 版　·　可离线打开本指南</footer>
+</main></body></html>
